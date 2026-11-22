@@ -1,4 +1,4 @@
 # Startseite
-* [Willkommen.md]
+* [Willkommen](Willkommen)
 
 # Dateien
