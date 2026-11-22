@@ -1,4 +1,4 @@
 # Startseite
-* [Willkommen](Willkommen)
+* [Home](Home)
 
 # Dateien
