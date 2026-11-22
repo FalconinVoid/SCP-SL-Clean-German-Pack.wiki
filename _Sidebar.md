@@ -1,4 +1,0 @@
-# Startseite
-* [Home](Home)
-
-# Dateien
