@@ -9,3 +9,4 @@
 # Docs
 * [ActionCategory](ActionCategory)
 * [AttachmentDescriptiveAdvantages](AttachmentDescriptiveAdvantages)
+* [AttachmentDescriptiveDownsides](AttachmentDescriptiveDownsides)
