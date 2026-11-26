@@ -1,5 +1,3 @@
-# AttachmentDescriptiveAdvantages
-
 Enthält positive Eigenschaften von Waffenaufsätzen.
 Sie verändern keine schon bestehenden Werte der Waffe (wie z.B. Schaden).
 

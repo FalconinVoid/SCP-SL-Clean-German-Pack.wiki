@@ -1,5 +1,3 @@
-# Font Awesome
-
 Font Awesome ist eine Emojibibliothek, deren Emojis in SCP-SL genutzt werden.
 Wenn man ein Emoji nutzen möchte, kann auf [fontawesome.com](https://fontawesome.com/) aufsuchen.
 ACHTUNG! Manchmal gehen auch Emojis von [Font Awesome](https://fontawesome.com/) nicht!

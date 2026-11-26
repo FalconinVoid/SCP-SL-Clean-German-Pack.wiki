@@ -1,5 +1,3 @@
-# Rolleneinheitlichkeit
-
 Um sicher zu gehen, dass das ganze Textpaket einheitlich bleibt, achte bitte auf folgende Details.
 
 ## SCPs
