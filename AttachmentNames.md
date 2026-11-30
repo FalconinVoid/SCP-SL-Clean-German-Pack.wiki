@@ -5,10 +5,21 @@ Diese werden nach folgendem Format geschrieben:
 ACHTUNG! Da einige Attachments auf mehreren Waffen vorkommen, müssen ihre Vor- und Nachteile grober sein.
 
 ## Kategorien
-### Universal
-- Mobilität (Gewicht, Ziehzeit, Zielgeschwindigkeit): \uf70c
-- Präzision (Deutlich bessere Zoom-Stärke, Rückstoß beim Zielen): \uf05b
-- Tarnung (Nachtsicht, Laser, Licht, Lautstärke): \uf070
-- Stabilität (Rückstoß): \uf13d
-- Hüftfeuer (Rückstoß beim Hüftfeuer): \uf0e7
-- Aufklärung (Licht, Sichtbarkeit durchs Visir, Nachtsicht, Munitionszähler): \uf0eb
+### Standartteile
+- Mobilität (Gewicht): \uf70c
+- Präzision (Deutlich bessere Zoom-Stärke, Zielen, Sichtbarkeit durchs Visir): \uf05b
+- Tarnung (Nachtsicht, Mündungsfeuerdämpfer, Lautstärke): \uf070
+- Stabilität (Rückstoß, Pallet Spread, Accuracy): \uf13d
+- Waffenbereitschaft (Hüftfeuer, Ziehzeit, Zielgeschwindigkeit): \uf0e7
+- Aufdeckung (Licht, Munitionszähler, Laser, Lautstärke): \uf0eb
+- Tödlichkeit (Schaden, Panzerbrechung, Feuerrate): \uf54c
+
+### Munition
+- FMJ: \uf505 ```<color=#9999ff></color>```
+- AP: \uf3ed ```<color=#5555ff></color>```
+- JHP: \uf007 ```<color=#ffb5b5></color>```
+
+- Kleine Magazine: Mobilitätsvorteil
+- Normale Magazine: Kein Vor-und Nachteil
+- Erweiterte & Trommelmagazine: Mobilitätsnachteil
+- 7-Schuss: Präzisionsnachteil
